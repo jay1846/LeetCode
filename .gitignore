@@ -1,0 +1,11 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# IDE & OS generated files
+.vscode/
+.idea/
+.DS_Store
+
