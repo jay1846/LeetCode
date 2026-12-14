@@ -18,4 +18,5 @@ Each solution focuses on clean code, optimal time/space complexity, and clear pr
 | 0001 | [Two Sum](https://leetcode.com) | Easy | Array, Brute Force | [Python](./Easy/0001_two_sum.py) |
 | 0094 | [Binary Tree Inorder Traversal](https://leetcode.com) | Easy | Binary Tree, DFS, Recursion | [Python](./Easy/0094_binary_tree_inorder_traversal.py) |
 | 0100 | [Same Tree](https://leetcode.com) | Easy | Binary Tree, DFS, Recursion | [Python](./Easy/0100_same_tree.py) |
+| 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Array, Binary Search | [Python](./Easy/0035_search_insert_position.py) |
 
