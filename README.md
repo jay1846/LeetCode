@@ -19,4 +19,5 @@ Each solution focuses on clean code, optimal time/space complexity, and clear pr
 | 0094 | [Binary Tree Inorder Traversal](https://leetcode.com) | Easy | Binary Tree, DFS, Recursion | [Python](./Easy/0094_binary_tree_inorder_traversal.py) |
 | 0100 | [Same Tree](https://leetcode.com) | Easy | Binary Tree, DFS, Recursion | [Python](./Easy/0100_same_tree.py) |
 | 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Array, Binary Search | [Python](./Easy/0035_search_insert_position.py) |
+| 0104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | [Python](./Easy/0104_maximum_depth_of_binary_tree.py) |
 
